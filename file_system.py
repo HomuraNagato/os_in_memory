@@ -44,6 +44,7 @@ class FileSystem:
         return "/" + "/".join(path)
 
     def _get_node(self, target: str) -> Node:
+        # search through filesystem to find node that has path equal to target
 
         res = None
         nodes = [ self.root ]
